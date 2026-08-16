@@ -1,3 +1,5 @@
+
+
 # Annotated Events
 This is a port of [JDA's AnnotatedEventManager](https://github.com/DV8FromTheWorld/JDA/blob/master/src/main/java/net/dv8tion/jda/core/hooks/AnnotatedEventManager.java) so you can use the EventManager without any dependencies.
 
@@ -65,7 +67,7 @@ public class EventListener {
 ```
 
 
-`The class or method where you wanto to initialize the EventManager`
+`The class or method where you want to initialize the EventManager`
 ```java
 
 // Optionally you can pass your own ExecutorService
